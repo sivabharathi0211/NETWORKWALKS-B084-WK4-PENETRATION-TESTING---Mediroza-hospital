@@ -29,7 +29,7 @@ The assessment was conducted over a five-day period as part of NETWORKWALKS – 
 
 Parameter| Details
 Client| Mediroza General Hospital
-Target Website| https://medirozahospital.com
+Target Website| "https://medirozahospital.com" (https://medirozahospital.com)
 Target IP Address| "199.188.201.16"
 Assessment Type| Black-Box Web Application Penetration Test
 Assessment Duration| 5 Days
@@ -50,7 +50,6 @@ JTR Wordlist| Password Auditing
 qpdf| PDF Decryption and Analysis
 ExifTool| PDF Metadata Extraction
 Web Browser| Web Application Assessment
-
 
 🔬 Project Modules
 
