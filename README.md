@@ -137,13 +137,16 @@ Overall Risk Rating: CRITICAL
 
 📊 Vulnerability Assessment Summary
 
-ID| Vulnerability| Severity
-F1| SQL Injection Authentication Bypass| 🔴 Critical
-F2| Full Database Backup Exposure| 🔴 Critical
-F3| Weak & Default PDF Passwords| 🟠 High
-F4| Directory Listing Enabled| 🟠 High
-F5| Sensitive PDF Metadata Disclosure| 🟡 Medium
-F6| Sensitive Directory Disclosure via robots.txt| 🟢 Low
+
+| ID | Vulnerability | Severity |
+| :--- | :--- | :--- |
+| **F1** | SQL Injection Authentication Bypass | 🔴 Critical |
+| **F2** | Full Database Backup Exposure | 🔴 Critical |
+| **F3** | Weak & Default PDF Passwords | 🟠 High |
+| **F4** | Directory Listing Enabled | 🟠 High |
+| **F5** | Sensitive PDF Metadata Disclosure | 🟡 Medium |
+| **F6** | Sensitive Directory Disclosure via robots.txt | 🟢 Low |
+
 
 🔗 Attack Chain Overview
 
@@ -158,14 +161,17 @@ The assessment identified the following sequence of security weaknesses:
 
 🛠️ Recommended Security Improvements
 
-Area| Recommended Action
-Authentication| Implement parameterized SQL queries and secure authentication controls.
-Database Security| Remove publicly accessible database backups.
-Password Security| Enforce strong, unique document passwords.
-Web Server| Disable directory listing and indexing.
-PDF Security| Remove sensitive metadata before document distribution.
-Information Disclosure| Protect sensitive directories using proper access controls.
-Incident Response| Review potential data exposure and applicable breach notification obligations.
+| Area | Recommended Action |
+| :--- | :--- |
+| **Authentication** | Implement parameterized SQL queries and secure authentication controls. |
+| **Database Security** | Remove publicly accessible database backups. |
+| **Password Security** | Enforce strong, unique document passwords. |
+| **Web Server** | Disable directory listing and indexing. |
+| **PDF Security** | Remove sensitive metadata before document distribution. |
+| **Information Disclosure** | Protect sensitive directories using proper access controls. |
+| **Incident Response** | Review potential data exposure and applicable breach notification obligations. |
+
+
 
 📸 Project Screenshots
 
@@ -231,3 +237,7 @@ All testing activities were conducted under written authorization and within the
 🙏 Acknowledgement
 
 Grateful to NETWORKWALKS for providing the opportunity to gain practical exposure to penetration testing and vulnerability assessment.
+
+✍️ Author 
+
+Siva Bharathi R | Cybersecurity intern. 
